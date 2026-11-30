@@ -70,5 +70,14 @@
 - Hecho: sección 4.2 Análisis y diseño (actores, diagrama de casos de uso, especificación de CU-01, 8 historias de
   usuario, 9 reglas de negocio, módulos del sistema, seguridad y 8 riesgos) y evaluación de calidad ISO/IEC 25010 en 4.5.
 - Hecho: manual técnico y manual de usuario (docs/), plan de despliegue y evidencia de instalación (sección 4.7).
-- Siguiente paso: cierre (limpieza de la plantilla, conclusiones, glosario y pendientes).
+- Hecho: cierre del documento: tabla de contenido y listas de tablas, figuras y apéndices actualizadas; títulos con
+  niveles APA; número de página en la cornisa; glosario (26 términos); conclusiones; apéndices A, B y C; limpieza de la plantilla.
+- Pendiente: nombre del director, enlace de la CVC, horas de la Tabla 1, pruebas manuales con el modelo actual y prueba de usabilidad.
 
+## 2026-11-30
+- Hecho: pruebas manuales repetidas con el modelo activo (regresión logística, versión 20261126-0000):
+  PS-02 a PS-10 y PI-03 aprobadas. Tiempo de respuesta máximo: 75,5 ms (meta < 2 s).
+- Hallazgo: O-01, el formulario no distingue una variable opcional vacía de un 0 (el caso 2 pasó de Regular a
+  Bueno/Aceptable con ceros). Queda como observación de usabilidad para Trabajo de Grado II.
+- Documento: Tablas 25, 26 y 27 y criterios de éxito actualizados.
+- Pendiente: prueba de usabilidad (RNF-01), reproducibilidad (RNF-02), visto bueno del modelo, datos del Word y video.
