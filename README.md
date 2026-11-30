@@ -3,6 +3,10 @@
 Trabajo de grado – Anyeli Tatiana Angulo Paz – Ingeniería en Sistemas, UNIAJC.
 Metodología: CRISP-DM. Datos: red de monitoreo de la CVC (1990–2025, 19 estaciones).
 
+Video de demostración: https://youtu.be/yGkbnJv_G18
+
+Datos de origen: https://www.datos.gov.co/Ambiente-y-Desarrollo-Sostenible/Calidad-del-agua-del-Rio-Cauca/d3ft-wu2b/about_data (descargados el 08-10-2026)
+
 ## Instalación
     py -m pip install -r requirements.txt
 
