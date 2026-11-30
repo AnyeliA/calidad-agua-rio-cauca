@@ -80,4 +80,14 @@
 - Hallazgo: O-01, el formulario no distingue una variable opcional vacía de un 0 (el caso 2 pasó de Regular a
   Bueno/Aceptable con ceros). Queda como observación de usabilidad para Trabajo de Grado II.
 - Documento: Tablas 25, 26 y 27 y criterios de éxito actualizados.
-- Pendiente: prueba de usabilidad (RNF-01), reproducibilidad (RNF-02), visto bueno del modelo, datos del Word y video.
+- Documento final del tercer corte (98 páginas, límite 100): horas de la Tabla 1 (96 h de la estudiante = 2 créditos
+  × 48 h; unas 16 h de asesoría), enlace y referencia APA del conjunto de datos de la CVC (datos.gov.co), Resumen y
+  Abstract con los resultados, control de versiones en el Apéndice B y eliminación de páginas en blanco.
+  El nombre del director queda pendiente hasta que sea asignado.
+- Video de demostración (1 min 40 s, con capturas reales del prototipo): https://youtu.be/yGkbnJv_G18
+- README con el enlace del video y de los datos de origen. Trello y hoja de seguimiento actualizados.
+- Entrega del tercer corte: documento v3 en PDF, repositorio y video.
+- Programado: prueba de reproducibilidad (RNF-02) con una compañera, usando el mismo archivo de la CVC
+  descargado el 08-10-2026; resultado esperado F1 validación 0,636 y F1 prueba 0,554. La evidencia se subirá a
+  docs/evidencias cuando se realice.
+- Pendiente: prueba de usabilidad con un usuario ajeno (RNF-01) y visto bueno de la docente al modelo.
